@@ -1,4 +1,7 @@
 package DaoJpa;
 
-public class IProdutoDaoJpa {
+import DomainJpa.ProdutoJpa;
+import genericJpa.IGenericJpaDao;
+
+public interface IProdutoDaoJpa extends IGenericJpaDao<ProdutoJpa, Long> {
 }
